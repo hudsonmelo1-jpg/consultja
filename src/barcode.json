@@ -1,0 +1,53 @@
+{
+  "products": [
+    {
+      "barcode": "123456789012",
+      "name": "Notebook Dell",
+      "price": 3499.99,
+      "category": "Eletrônicos",
+      "stock": 15
+    },
+    {
+      "barcode": "987654321098",
+      "name": "Mouse Logitech",
+      "price": 89.90,
+      "category": "Periféricos",
+      "stock": 45
+    },
+    {
+      "barcode": "555666777888",
+      "name": "Teclado Mecânico",
+      "price": 299.90,
+      "category": "Periféricos",
+      "stock": 28
+    },
+    {
+      "barcode": "111222333444",
+      "name": "Monitor LG 24\"",
+      "price": 899.99,
+      "category": "Monitores",
+      "stock": 12
+    },
+    {
+      "barcode": "444555666777",
+      "name": "Webcam HD",
+      "price": 149.90,
+      "category": "Periféricos",
+      "stock": 32
+    },
+    {
+      "barcode": "999888777666",
+      "name": "Headset Gamer",
+      "price": 199.90,
+      "category": "Áudio",
+      "stock": 22
+    },
+    {
+    "barcode": "7896213005931",
+      "name": "Placa de video ",
+      "price": 1999.90,
+      "category": "hardware",
+      "stock": 33
+    }
+  ]
+}

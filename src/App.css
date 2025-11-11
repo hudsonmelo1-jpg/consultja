@@ -1,0 +1,265 @@
+
+
+/* Container Principal */
+.container {
+  min-height: 100vh;
+  background: linear-gradient(to bottom right, #eff6ff, #ced41e);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.wrapper {
+  width: 100%;
+  max-width: 28rem;
+}
+
+/* Header */
+.header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.icon-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.icon {
+  width: 3rem;
+  height: 3rem;
+  background-color: hsl(240, 80%, 46%);
+  border-radius: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 1.5rem;
+}
+
+.title {
+  font-size: 1.875rem;
+  font-weight: bold;
+  color: #111827;
+  margin-bottom: 0.5rem;
+  margin-top: 0;
+}
+
+.subtitle {
+  color: #4b5563;
+  margin: 0;
+}
+
+/* Card */
+.card {
+  background-color: white;
+  border-radius: 0.5rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  margin-bottom: 1.5rem;
+  padding: 1.5rem;
+}
+
+.card-header {
+  margin-bottom: 1rem;
+}
+
+.card-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #111827;
+  margin: 0 0 0.25rem 0;
+}
+
+.card-description {
+  font-size: 0.875rem;
+  color: #6b7280;
+  margin: 0;
+}
+
+/* Input */
+.input {
+  width: 100%;
+  padding: 0.75rem;
+  font-size: 1.125rem;
+  border: 2px solid #e5e7eb;
+  border-radius: 0.375rem;
+  box-sizing: border-box;
+  margin-bottom: 1rem;
+  transition: border-color 0.2s;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #4f46e5;
+}
+
+/* Buttons */
+.button-container {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.button {
+  flex: 1;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 0.375rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.button-primary {
+  background-color: #4f46e5;
+  color: white;
+}
+
+.button-primary:hover {
+  background-color: #4338ca;
+}
+
+.button-secondary {
+  background-color: white;
+  color: #111827;
+  border: 1px solid #d1d5db;
+}
+
+.button-secondary:hover {
+  background-color: #f9fafb;
+}
+
+/* Alerts */
+.alert {
+  padding: 1rem;
+  border-radius: 0.375rem;
+  margin-bottom: 1.5rem;
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+}
+
+.alert-error {
+  background-color: #fee2e2;
+  border: 1px solid #fecaca;
+  color: #991b1b;
+}
+
+.alert-success {
+  background-color: #dcfce7;
+  border: 1px solid #bbf7d0;
+  color: #166534;
+}
+
+/* Product Card */
+.product-card {
+  background-color: white;
+  border-radius: 0.5rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  border: 1px solid #dcfce7;
+}
+
+.product-header {
+  background-color: #f0fdf4;
+  padding: 1.5rem;
+  border-bottom: 1px solid #dcfce7;
+  border-top-left-radius: 0.5rem;
+  border-top-right-radius: 0.5rem;
+}
+
+.product-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #15803d;
+  margin: 0;
+}
+
+.product-content {
+  padding: 1.5rem;
+}
+
+.product-field {
+  margin-bottom: 1.5rem;
+}
+
+.product-field:not(:last-child) {
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 1rem;
+}
+
+.product-label {
+  font-size: 0.875rem;
+  color: #4b5563;
+  margin-bottom: 0.25rem;
+}
+
+.product-name {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #111827;
+  margin: 0;
+}
+
+.product-price {
+  font-size: 1.875rem;
+  font-weight: bold;
+  color: #4f46e5;
+  margin: 0;
+}
+
+.product-barcode {
+  font-size: 1.125rem;
+  font-family: monospace;
+  color: #374151;
+  margin: 0;
+}
+
+/* Example Card */
+.example-card {
+  background-color: #eef2ff;
+  border: 1px solid #c7d2fe;
+  margin-top: 1.5rem;
+}
+
+.example-title {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #3730a3;
+  margin: 0 0 0.5rem 0;
+}
+
+.example-list {
+  list-style: disc;
+  padding-left: 1.25rem;
+  margin: 0;
+  color: #4c1d95;
+}
+
+.example-list li {
+  margin-bottom: 0.25rem;
+}
+
+.example-text {
+  font-size: 0.875rem;
+  color: #3730a3;
+  margin: 0 0 0.5rem 0;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .wrapper {
+    max-width: 100%;
+  }
+
+  .title {
+    font-size: 1.5rem;
+  }
+
+  .button {
+    font-size: 0.875rem;
+    padding: 0.625rem;
+  }
+}
